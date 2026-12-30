@@ -30,7 +30,7 @@
 - 🐈‍⬛ [GitHub 저장소](https://github.com/sner0906-ui/codyssey-mission-1-1)
 - 🌐 [포트폴리오 바로가기](https://sner0906-ui.github.io/codyssey-mission-1-1/)
 
-※ GitHub Pages 배포 예정 주소입니다.
+🚀 GitHub Pages 배포 완료
 
 ## 🧸 사용 기술
 
@@ -125,16 +125,24 @@ codyssey-mission-1-1/
 
 ![Dark Mode](screenshots/dark-mode.png)
 
-## 🧪 최종 확인
+## 🧪 최종 검증
+
+주요 기능은 코드 구현 여부를 기준으로 표시했으며,
+아래 항목은 실제 실행 및 배포 환경에서 확인했습니다.
 
 - [x] 로컬 홈페이지 실행
+- [x] GitHub 공개 저장소 업로드
+- [x] GitHub Pages 배포
+- [x] 공개 홈페이지 접속
+- [x] 다크 모드 전환
+- [x] 새로고침 후 테마 설정 유지
 - [x] 실제 GitHub 프로젝트 목록 표시
-- [x] 실제 이메일 수신
+- [x] 언어별 프로젝트 필터링
+- [x] 문의 양식 유효성 검사
+- [x] 실제 이메일 전송 및 수신
 - [x] 제출용 스크린샷 3종 저장
-- [ ] 이미지 출처 및 사용 권한 확인
-- [ ] GitHub 저장소 업로드
-- [ ] GitHub Pages 배포
-- [ ] 공개 배포 환경 전체 기능 확인
+- [ ] 나머지 인터랙션 및 API 예외 상태 배포 환경 재검증
+- [ ] 이미지 출처 및 사용 권한 최종 확인
 
 ## 🐰 Developer
 
